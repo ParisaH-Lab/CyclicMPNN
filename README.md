@@ -4,6 +4,7 @@
 </p>
 
 Read [CyclicMPNN paper](https://doi.org/10.64898/2026.01.31.702993 ).
+CyclicMPNN training and test data can be found [here](https://zenodo.org/records/20839855).
 
 This repository is a derivative of [ProteinMPNN](https://github.com/dauparas/ProteinMPNN) (Dauparas et al., 2022)
 
